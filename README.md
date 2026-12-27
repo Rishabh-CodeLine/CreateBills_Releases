@@ -1,10 +1,14 @@
 # CreateBills — Official Releases
 
+[![Official Website](https://img.shields.io/badge/Website-createbills.com-0071e3?style=flat-square)](https://createbills.com/)
 [![Latest Release](https://img.shields.io/github/v/release/Rishabh-CodeLine/CreateBills_Releases?label=Latest%20Version&color=0071e3&style=flat-square)](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-1d1d1f?style=flat-square)](#download-latest-release)
 [![Offline](https://img.shields.io/badge/Mode-100%25%20Offline%20SQLite-16a34a?style=flat-square)](#key-features)
 
-**CreateBills** is a 100% offline desktop **Indian GST Billing, POS 2.0, and Inventory Management** application built for retailers, wholesalers, distributors, and service businesses.
+**[CreateBills](https://createbills.com/)** is a 100% offline desktop **Indian GST Billing, POS 2.0, and Inventory Management** application built natively for **Windows & macOS**.
+
+- **Official Website:** [https://createbills.com](https://createbills.com/)
+- **Solutions:** [GST Billing for macOS](https://createbills.com/gst-billing-mac.html) · [Retail & Kirana POS 2.0](https://createbills.com/retail-pos-software.html) · [Wholesale & Dual UOM](https://createbills.com/wholesale-gst-billing.html) · [Docs & Shortcuts](https://createbills.com/docs.html)
 
 > This repository hosts **official compiled installers and auto-update metadata** for CreateBills.
 
