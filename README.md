@@ -59,6 +59,8 @@ All installers are hosted under [**GitHub Releases → Latest**](https://github.
 
 | Version | Highlights |
 | :--- | :--- |
+| **`v2.8.0`** | 1-Click Background Auto-Updater (`electron-updater`), Balanced Trial Balance Report, TDS & TCS Summary, Multi-Bank/Cash/UPI Accounts, and Enforced Role-Based Staff Permissions (including POS Cashier). |
+| **`v2.7.1`** | Hardened Ed25519 Offline Licensing (OS MachineGuid, anti-clock-rollback, bind seal) & official Light/Dark brand wordmarks. |
 | **`v2.7.0`** | Offline Ed25519 License Activation, Multi-Currency & Export/SEZ Invoices, Party-Specific Contract Price List, Partial Document Conversion, POS Customer-Facing Second Display, Public Auto-Update & CI/CD. |
 | **`v2.6.0`** | Native Fluent Confirm Dialogs & Global Toasts, GST HSN/Tax-Rate Summary Table on PDFs, Configurable Negative-Stock Guard, Overdue Follow-Up Tracker, Direct SMTP PDF Email. |
 | **`v2.5.0`** | Actionable Command Center Dashboard, Remember Me login, Tax-Inclusive GST toggle, Portaled Searchable Comboboxes, Custom Invoice Fields, Print Copy Watermarks, `F1` Keyboard Shortcuts. |
