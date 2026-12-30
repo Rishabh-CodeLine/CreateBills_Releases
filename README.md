@@ -14,16 +14,16 @@
 
 ---
 
-## Download Latest Release (`v2.7.0`)
+## Download Latest Release (`v3.0.5`)
 
 All installers are hosted under [**GitHub Releases → Latest**](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest):
 
 | Platform | Package | Download |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | Setup Installer (Recommended) | [CreateBills-Setup-2.7.0.exe](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest/download/CreateBills-Setup-2.7.0.exe) |
-| **Windows 10 / 11 (x64)** | Portable Edition (No Install / USB) | [CreateBills-2.7.0.exe](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest/download/CreateBills-2.7.0.exe) |
-| **macOS (Apple Silicon M1–M4)** | Universal Disk Image | [CreateBills-2.7.0-arm64.dmg](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest/download/CreateBills-2.7.0-arm64.dmg) |
-| **macOS (Intel x64)** | Disk Image | [CreateBills-2.7.0.dmg](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest/download/CreateBills-2.7.0.dmg) |
+| **Windows 10 / 11 (x64)** | Setup Installer (Recommended) | [CreateBills-Setup-3.0.5.exe](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest/download/CreateBills-Setup-3.0.5.exe) |
+| **Windows 10 / 11 (x64)** | Portable Edition (No Install / USB) | [CreateBills-3.0.5.exe](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest/download/CreateBills-3.0.5.exe) |
+| **macOS (Apple Silicon M1–M4)** | Universal Disk Image | [CreateBills-3.0.5-arm64.dmg](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest/download/CreateBills-3.0.5-arm64.dmg) |
+| **macOS (Intel x64)** | Disk Image | [CreateBills-3.0.5.dmg](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest/download/CreateBills-3.0.5.dmg) |
 
 ---
 
@@ -59,6 +59,9 @@ All installers are hosted under [**GitHub Releases → Latest**](https://github.
 
 | Version | Highlights |
 | :--- | :--- |
+| **`v3.0.5`** | Windows Native ListView Selection (`Click`, `Ctrl+Click`, `Shift+Click`, `Ctrl+A`, double-click stays selected), Gmail-style zero-shift header selection bar, Contacts multi-select & bulk delete, Right-Click Row Context Menus, Sticky Table Headers, Comfortable/Compact Row Density Toggle, Smart Search Empty States, Centered Circular Table Loading Spinner, Native Desktop `Ctrl+A` guard, Layered `Escape` handling, and Circular Back Button with preserved page/filter/selection state. |
+| **`v3.0.4`** | Exact Tax-Inclusive & LUT Zero-Rated Export GST parity with automated CI math test suite, Global 6-Theme Floating Tooltips, Natural Hindi (`हिन्दी`) overhaul, Compact KPI summary strips, Dedicated POS Catalog Scrolling & Aligned Category Bar, 1-Click Record Payment / Adjust Stock / Repeat Last Invoice shortcuts, and always-available Items & Services in Simple Billing. |
+| **`v3.0.3`** | 6 Professional Themes (*Fluent Dark*, *Fluent Light*, *Liquid Glass*, *Executive Slate*, *Corporate Ivory*, *Emerald Fintech*), Multi-Page Table Selection with Bulk Mark Paid / Bulk Delete / Bulk Print, Popup-Aware Global Progress Bar & Anti-Double-Click Loaders, Touch-Friendly POS with Resizable Cart Panel & On-Screen Keypad, Keyboard-Navigable Search & Dropdowns (`↑`/`↓`/`Enter`/`Tab`), Persistent Window State, and Windows 11 Barcode Label Printing fix. |
 | **`v3.0.0`** | Visual Barcode & MRP Sticker Designer (6 presets + field toggles), Multi-Company Consolidated Overview, and NIC E-Invoice / E-Way Pre-Upload Validator. |
 | **`v2.9.0`** | System Tray quick launcher, Proactive Update Banner, Slide-Over Quick-View Drawer, 4 Printable Invoice Layouts, and 1-Click Clear Demo Data & Start Fresh. |
 | **`v2.8.0 – v2.8.2`** | 1-Click Background Auto-Updater (`electron-updater`), Balanced Trial Balance Report, TDS & TCS Summary, Multi-Bank/Cash/UPI Accounts, and Enforced Role-Based Staff Permissions (including POS Cashier). |
