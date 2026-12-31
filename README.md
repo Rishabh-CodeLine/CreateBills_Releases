@@ -14,16 +14,16 @@
 
 ---
 
-## Download Latest Release (`v3.0.6`)
+## Download Latest Release (`v3.0.7`)
 
 All installers are hosted under [**GitHub Releases → Latest**](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest):
 
 | Platform | Package | Download |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | Setup Installer (Recommended) | [CreateBills-Setup-3.0.6.exe](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest/download/CreateBills-Setup-3.0.6.exe) |
-| **Windows 10 / 11 (x64)** | Portable Edition (No Install / USB) | [CreateBills-3.0.6.exe](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest/download/CreateBills-3.0.6.exe) |
-| **macOS (Apple Silicon M1–M4)** | Universal Disk Image | [CreateBills-3.0.6-arm64.dmg](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest/download/CreateBills-3.0.6-arm64.dmg) |
-| **macOS (Intel x64)** | Disk Image | [CreateBills-3.0.6.dmg](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest/download/CreateBills-3.0.6.dmg) |
+| **Windows 10 / 11 (x64)** | Setup Installer (Recommended) | [CreateBills-Setup-3.0.7.exe](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest/download/CreateBills-Setup-3.0.7.exe) |
+| **Windows 10 / 11 (x64)** | Portable Edition (No Install / USB) | [CreateBills-3.0.7.exe](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest/download/CreateBills-3.0.7.exe) |
+| **macOS (Apple Silicon M1–M4)** | Universal Disk Image | [CreateBills-3.0.7-arm64.dmg](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest/download/CreateBills-3.0.7-arm64.dmg) |
+| **macOS (Intel x64)** | Disk Image | [CreateBills-3.0.7.dmg](https://github.com/Rishabh-CodeLine/CreateBills_Releases/releases/latest/download/CreateBills-3.0.7.dmg) |
 
 ---
 
@@ -69,6 +69,7 @@ All installers are hosted under [**GitHub Releases → Latest**](https://github.
 
 | Version | Highlights |
 | :--- | :--- |
+| **`v3.0.7`** | Hardened Offline Ed25519 Licensing Security: mandatory timing-safe `licenseBindSeal`, dual SQLite + disk anti-clock-rollback seals, future-`iat` rejection, tamper-proof monotonic 50-invoice/month Free quota (cannot be reset by deleting invoices), IPC print/thermal template enforcement, production DevTools lockout, and automated CI security test suite. |
 | **`v3.0.6`** | Enforced **Free, Pro & Enterprise** editions with backend-verified offline Ed25519 licensing (Free: 1 company, 50 invoices/month, Sales/Quotations, standard A4 PDF; Pro: unlimited companies & invoices, POS 2.0, Recurring, Purchases/Orders/Returns, Custom Templates, Barcodes, Multi-Warehouse, LAN Sync, GST/Tally exports; Enterprise: Multi-User RBAC, Audit Log, Multi-PC keys), live sidebar quota pill, and 1-click Machine ID copy. |
 | **`v3.0.5`** | Windows Native ListView Selection (`Click`, `Ctrl+Click`, `Shift+Click`, `Ctrl+A`, double-click stays selected), Gmail-style zero-shift header selection bar, Contacts multi-select & bulk delete, Right-Click Row Context Menus, Sticky Table Headers, Comfortable/Compact Row Density Toggle, Smart Search Empty States, Centered Circular Table Loading Spinner, Native Desktop `Ctrl+A` guard, Layered `Escape` handling, and Circular Back Button with preserved page/filter/selection state. |
 | **`v3.0.4`** | Exact Tax-Inclusive & LUT Zero-Rated Export GST parity with automated CI math test suite, Global 6-Theme Floating Tooltips, Natural Hindi (`हिन्दी`) overhaul, Compact KPI summary strips, Dedicated POS Catalog Scrolling & Aligned Category Bar, 1-Click Record Payment / Adjust Stock / Repeat Last Invoice shortcuts, and always-available Items & Services in Simple Billing. |
